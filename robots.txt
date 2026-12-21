@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gheysennolhan-sudo.github.io/rempart/sitemap.xml
